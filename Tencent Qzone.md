@@ -1,7 +1,7 @@
-# QQ空间服务协议
+# QQ 空间服务协议
 
 ```
-原始协议地址：https://sample.com
+原始协议地址：https://qzone.qq.com/web/tk.html
 所属公司名称：腾讯公司
 最后编辑时间：2019-04-22
 协议是否有效：是
