@@ -1,0 +1,9 @@
+## 公司/协议列表（子母序）
+
+[腾讯・QQ 空间服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone)
+
+
+
+----
+
+[声明](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement)・[关于](https://github.com/smilonely/I-dont-wanna-read-it/wiki/About) 
