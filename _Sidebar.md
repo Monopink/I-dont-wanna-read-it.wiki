@@ -6,4 +6,4 @@
 
 ----
 
-[声明](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement)・[关于](https://github.com/smilonely/I-dont-wanna-read-it/wiki/About) 
+[声明](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement)・[关于](https://github.com/smilonely/I-dont-wanna-read-it/wiki/About)・[变更日志](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Change-log)
