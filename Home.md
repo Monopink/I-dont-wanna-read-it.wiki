@@ -10,7 +10,7 @@
 
 <br />
 
-[使用前请看](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement)
+使用前请看 [声明](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement) 
 
 <br />
 
