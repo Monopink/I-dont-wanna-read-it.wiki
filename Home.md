@@ -10,6 +10,10 @@
 
 <br />
 
+[使用前请看](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Statement)
+
+<br />
+
 ## 公司/协议列表
 
 [腾讯公司](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-home)
