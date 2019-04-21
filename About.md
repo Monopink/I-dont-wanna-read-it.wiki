@@ -10,6 +10,12 @@
 
 <br />
 
+![licence](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)
+
+本 Wiki 内容使用 [知识共享署名-非商业性使用 4.0 国际许可协议  (CC BY-NC 4.0) ](http://creativecommons.org/licenses/by-nc/4.0/) 进行许可。
+
+<br />
+
 ## 如果你也想加入
 
 本 Wiki 可登录 Github 帐号直接编辑，你可以点击 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/_new) 直接添加一个新的页面，页面名字以「公司名 + 协议概括」的英文形式命名。
@@ -27,6 +33,10 @@
 同时。
 
 整个 Wiki 的源码我放在了 Code 部分，你可以像完善代码仓库一样，以前文提到的格式和规范，提交 Pull request。同样我会来把页面加入 Wiki。
+
+<br />
+
+另外，相信你也看到了，本 Wiki 默认遵守 CC-BY-NC 4.0 协议，我也推荐你遵守它；当然，如果你要另行协议或者保留所有权利，请在页面里声明。
 
 <br />
 
