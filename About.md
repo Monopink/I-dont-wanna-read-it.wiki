@@ -18,7 +18,7 @@
 
 ## 如果你也想加入
 
-本 Wiki 可登录 Github 帐号直接编辑，你可以点击 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/_new) 直接添加一个新的页面，页面名字以「公司名 + 协议概括」的英文形式命名。
+本 Wiki 可登录 Github 帐号直接编辑，你可以点击 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/_new) 直接添加一个新的页面，页面名字以「公司名 + 产品协议概括」的英文形式命名。
 
 例如：`Tencent QQ`
 
@@ -32,7 +32,7 @@
 
 同时。
 
-整个 Wiki 的源码我放在了 Code 部分，你可以像完善代码仓库一样，以前文提到的格式和规范，提交 Pull request。同样我会来把页面加入 Wiki。
+整个 Wiki 的源码我放在了 Code 部分，你可以像完善代码仓库一样，以前文提到的格式和规范，提交 Pull request。同样我会把页面加入 Wiki。
 
 <br />
 
