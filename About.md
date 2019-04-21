@@ -12,7 +12,7 @@
 
 ![licence](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)
 
-本 Wiki 内容使用 [知识共享署名-非商业性使用 4.0 国际许可协议  (CC BY-NC 4.0) ](http://creativecommons.org/licenses/by-nc/4.0/) 进行许可。
+本 Wiki 内容使用 [知识共享署名-非商业性使用 4.0 国际许可协议  (CC BY-NC 4.0) ](http://creativecommons.org/licenses/by-nc/4.0/) 进行许可。
 
 <br />
 
@@ -22,7 +22,7 @@
 
 例如：`Tencent QQ`
 
-而由于http的特性，此时这个页面的链接是`https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ`（添加了横杠）
+而由于 http 的特性，此时这个页面的链接是`https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ`（添加了横杠）
 
 我建议页面的内容使用一个规范格式，参考 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Sample)。
 
