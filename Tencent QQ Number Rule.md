@@ -1,4 +1,4 @@
-# QQ号码规则
+# QQ 号码规则
 
 ```
 原始协议地址：https://zc.qq.com/chs/agreement1_chs.html
@@ -54,7 +54,7 @@
 
 ## 其他
 
-- 本规则内容包括 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Service) 。
+- 本规则内容包括 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service) 。
 
 - 个人信息问题包含在 [腾讯隐私政策](http://www.qq.com/privacy.htm) 中。
 

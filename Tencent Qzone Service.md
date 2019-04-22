@@ -43,7 +43,7 @@
 
 ## 其他
 
-- 本协议内容同时包括 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Service)、[QQ 号码规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ-Number-Rule)、[QQ 空间使用规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Usage-Rules)。
+- 本协议内容同时包括 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service)、[QQ 号码规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ-Number-Rule)、[QQ 空间使用规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Usage-Rules)。
 
 <br />
 
