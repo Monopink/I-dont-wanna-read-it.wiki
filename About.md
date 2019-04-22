@@ -18,13 +18,15 @@
 
 ## 如果你也想加入
 
-本 Wiki 可登录 Github 帐号直接编辑，你可以点击 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/_new) 直接添加一个新的页面，页面名字以「公司名 + 产品协议概括」的英文形式命名。
+本项目使用 Wiki 的文件结构，以 Markdown 语法。
+
+登录 Github 帐号直接编辑，你可以点击 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/_new) 直接添加一个新的页面，页面名字以「公司名 + 产品协议概括」的英文形式命名。
 
 例如：`Tencent QQ`
 
 而由于 http 的特性，此时这个页面的链接是`https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ`（添加了横杠）
 
-我建议页面的内容使用一个规范格式，参考 [这里](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Sample)。
+我建议页面的内容使用一个 [规范格式](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Sample)。
 
 而主页和其他索引部分你也可以顺便编辑好，如果没有的话我会来完善添加。
 
