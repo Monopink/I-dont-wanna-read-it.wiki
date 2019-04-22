@@ -1,4 +1,4 @@
-# QQ空间使用规则
+# QQ 空间使用规则
 
 ```
 原始协议地址：https://qzone.qq.com/web/rule.html
@@ -45,7 +45,7 @@
 
 ## 其他
 
-- 本规则是 [QQ 空间服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Service) 的一部分。
+- 本规则是 [QQ 空间服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Service) 的一部分。
 
 
 
