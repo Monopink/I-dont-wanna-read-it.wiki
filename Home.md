@@ -26,6 +26,10 @@
 
 [QQ 空间使用规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Usage-Rules)
 
+[腾讯微信软件许可及服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Wechat)
+
+[网易音乐人服务条款](https://github.com/smilonely/I-dont-wanna-read-it/wiki/NetEase-Musician)
+
 <br />
 
 <br />
