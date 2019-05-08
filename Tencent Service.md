@@ -70,7 +70,7 @@
 
 ## 其他
 
-- 本规则内容包括  [《腾讯隐私政策》](http://www.qq.com/privacy.htm) 。
+- 本规则内容包括  [腾讯隐私政策](http://www.qq.com/privacy.htm) 。
 
 - 有任何问题或异议，可联系 [腾讯客服](http://kf.qq.com)。
 
