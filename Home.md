@@ -10,7 +10,23 @@
 
 <br />
 
-## 公司/协议列表
+## 友情破裂链接
+
+> 隐私／Cookies 设置传送门
+
+[**TrustArc**（众多公司加入）](https://preferences-mgr.truste.com/)
+
+[腾讯广告个性化管理](https://privacy.qq.com/ads/optout.html)
+
+<br />
+
+> 帐号注销传送门
+
+
+
+<br />
+
+## 公司／协议列表
 
 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service)
 
