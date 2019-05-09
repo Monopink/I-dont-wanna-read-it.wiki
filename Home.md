@@ -20,9 +20,13 @@
 
 [腾讯广告个性化管理](https://privacy.qq.com/ads/optout.html)
 
+……
+
 ## 帐号注销传送门
 
 [淘宝网站自动服务](https://service.taobao.com/support/main/selfHelpTools/cancelAccount/cancelAnnounce.htm?spm=a1zaa.8161610.0.0.3ec91585JEOHIc)
+
+……
 
 <br />
 
