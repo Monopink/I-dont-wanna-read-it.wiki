@@ -10,6 +10,8 @@
 
 <br />
 
+<br />
+
 > 友情破裂链接
 
 ## 隐私／Cookies 设置传送门
@@ -17,8 +19,6 @@
 [**TrustArc**（众多公司加入）](https://preferences-mgr.truste.com/)
 
 [腾讯广告个性化管理](https://privacy.qq.com/ads/optout.html)
-
-<br />
 
 ## 帐号注销传送门
 
