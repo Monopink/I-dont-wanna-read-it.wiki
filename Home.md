@@ -10,9 +10,9 @@
 
 <br />
 
-## 友情破裂链接
+> 友情破裂链接
 
-> 隐私／Cookies 设置传送门
+## 隐私／Cookies 设置传送门
 
 [**TrustArc**（众多公司加入）](https://preferences-mgr.truste.com/)
 
@@ -20,15 +20,15 @@
 
 <br />
 
-> 帐号注销传送门
+## 帐号注销传送门
 
-
+[淘宝网站自动服务](https://service.taobao.com/support/main/selfHelpTools/cancelAccount/cancelAnnounce.htm?spm=a1zaa.8161610.0.0.3ec91585JEOHIc)
 
 <br />
 
 ## 公司／协议列表
 
-[腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service)
+[抖音用户协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/DouYin-Service-Agreement)
 
 [QQ 号码规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-QQ-Number-Rule)
 
@@ -36,9 +36,13 @@
 
 [QQ 空间使用规则](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Qzone-Usage-Rules)
 
+[网易音乐人服务条款](https://github.com/smilonely/I-dont-wanna-read-it/wiki/NetEase-Musician)
+
+[腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service)
+
 [腾讯微信软件许可及服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Wechat)
 
-[网易音乐人服务条款](https://github.com/smilonely/I-dont-wanna-read-it/wiki/NetEase-Musician)
+[今日头条用户协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/TouTiao-Service-Agreement)
 
 ……
 
