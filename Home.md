@@ -14,9 +14,17 @@
 
 > 友情破裂链接
 
-## 隐私／Cookies 设置传送门
+## 隐私 / Cookies 设置传送门
 
 [**TrustArc**（众多公司加入）](https://preferences-mgr.truste.com/)
+
+[Apple 管理你的隐私](https://www.apple.com/cn/privacy/manage-your-privacy/)
+
+[Microsoft 隐私](https://account.microsoft.com/privacy/)
+
+[Google 隐私设置检查](https://myaccount.google.com/privacycheckup?utm_source=pp&hl=zh_CN)
+
+[Twitter 个性化与数据](https://twitter.com/settings/account/personalization)
 
 [腾讯广告个性化管理](https://privacy.qq.com/ads/optout.html)
 
@@ -30,7 +38,7 @@
 
 <br />
 
-## 公司／协议列表
+## 公司/协议列表
 
 [「抖音」用户服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/ByteDance-DouYin)
 
