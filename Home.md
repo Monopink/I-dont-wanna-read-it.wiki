@@ -34,11 +34,15 @@
 
 [淘宝网站自动服务](https://service.taobao.com/support/main/selfHelpTools/cancelAccount/cancelAnnounce.htm?spm=a1zaa.8161610.0.0.3ec91585JEOHIc)
 
+[passport.baidu.com](passport.baidu.com)
+
 ……
 
 <br />
 
-## 公司/协议列表
+## 公司 / 协议列表
+
+[百度网盘服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Baidu-Disk-Duty )
 
 [「抖音」用户服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/ByteDance-DouYin)
 
@@ -55,6 +59,12 @@
 [腾讯服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Service)
 
 [腾讯微信软件许可及服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Wechat)
+
+[微博服务使用协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Weibo-Protocol)
+
+[「学习强国」学习平台服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Xuexi)
+
+<br />
 
 ……
 
