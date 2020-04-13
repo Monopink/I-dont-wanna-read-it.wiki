@@ -34,7 +34,7 @@
 
 [淘宝网站自动服务](https://service.taobao.com/support/main/selfHelpTools/cancelAccount/cancelAnnounce.htm?spm=a1zaa.8161610.0.0.3ec91585JEOHIc)
 
-[passport.baidu.com](passport.baidu.com)
+[百度帐号登录](passport.baidu.com)
 
 ……
 
