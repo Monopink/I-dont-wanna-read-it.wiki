@@ -1,5 +1,7 @@
 ## 公司/协议列表
 
+[百度网盘服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Baidu-Disk-Duty )
+
 [「抖音」用户服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/ByteDance-DouYin)
 
 [今日头条用户协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/ByteDance-TouTiao)
@@ -16,7 +18,9 @@
 
 [腾讯微信软件许可及服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Tencent-Wechat)
 
-<br />
+[微博服务使用协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Weibo-Protocol)
+
+[「学习强国」学习平台服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Xuexi)
 
 ----
 

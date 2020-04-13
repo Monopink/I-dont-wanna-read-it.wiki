@@ -64,8 +64,6 @@
 
 [「学习强国」学习平台服务协议](https://github.com/smilonely/I-dont-wanna-read-it/wiki/Xuexi)
 
-<br />
-
 ……
 
 <br />
